@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas Innovative Partners</title>
+  <meta name="description" content="Creative finance solutions, real estate services, hard money lending and referrals from Atlas Innovative Partners.">
+  <style>
+    :root{
+      --bg:#efefef;
+      --accent:#111;
+      --muted:#666;
+      --card:#ffffff;
+      --radius:12px;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Georgia, 'Times New Roman', serif;background:var(--bg);color:var(--accent);}
+
+    /* top nav */
+    .topbar{background:#fff;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:40}
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:72px;height:auto;border-radius:8px;display:block}
+    .brand h1{font-size:18px;margin:0}
+
+    .navlinks{display:flex;gap:18px}
+    .navlinks a{color:var(--accent);text-decoration:none;font-weight:600}
+
+    /* hamburger */
+    .hamburger{display:none;background:transparent;border:0;font-size:18px}
+
+    header.hero{padding:36px 0 20px;text-align:center}
+    header .tag{color:var(--muted);margin-top:4px}
+
+    /* Services grid */
+    section{padding:36px 0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(0,0,0,0.06);min-height:170px;display:flex;flex-direction:column;justify-content:space-between}
+    .card h3{margin:0 0 8px}
+    .card p{color:var(--muted);margin:0 0 12px}
+    .btn{background:#111;color:#fff;border:0;padding:10px 14px;border-radius:8px;cursor:pointer;align-self:start}
+
+    /* About & Testimonials */
+    .split{display:grid;grid-template-columns:280px 1fr;gap:30px;align-items:start}
+    .split img{width:100%;border-radius:8px}
+
+    blockquote{background:#fff;padding:18px;border-left:4px solid #ddd;border-radius:8px}
+
+    footer{background:#111;color:#fff;padding:30px 0}
+    footer a{color:#ffd;}
+
+    /* Responsive */
+    @media (max-width:1000px){.services{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}}
+    @media (max-width:700px){
+      .navlinks{display:none}
+      .hamburger{display:block}
+      .services{grid-template-columns:1fr}
+      .brand img{width:56px}
+      .brand h1{font-size:16px}
+      .container{padding:0 14px}
+    }
+
+    /* mobile nav drawer */
+    .mobile-nav{display:none}
+    .mobile-nav.open{display:block;padding:12px 0}
+    .mobile-nav a{display:block;padding:8px 0;border-bottom:1px solid #eee}
+
+    /* small visual niceties */
+    h2{margin-top:0}
+    .hr{height:1px;background:#ddd;margin:18px 0;border-radius:1px}
+    .meta{color:var(--muted);font-size:14px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    @media(max-width:700px){.contact-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <nav aria-label="Primary navigation">
+        <div class="brand">
+          <!-- Make sure the image file IMG_2206.jpeg is uploaded alongside this HTML file. If your filename differs, update the src accordingly. -->
+          <img src="IMG_2206.jpeg" alt="Atlas Innovative Partners logo" id="siteLogo">
+          <div>
+            <h1 style="margin-bottom:2px;">Atlas Innovative Partners</h1>
+            <div class="meta">Creative Finance Solutions • Honest Service</div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:18px">
+          <div class="navlinks" id="navlinks">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobileNav">☰</button>
+        </div>
+      </nav>
+      <div id="mobileNav" class="mobile-nav" role="menu">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <header class="hero container" id="home">
+      <h2 style="font-size:34px;margin:6px 0 4px;">Welcome to Atlas Innovative Partners</h2>
+      <p class="tag">Creative finance, real estate services, and partnership solutions.</p>
+      <div class="hr"></div>
+    </header>
+
+    <section class="container" id="services">
+      <h2>Our Services</h2>
+      <div class="services" aria-label="Services list">
+        <article class="card">
+          <div>
+            <h3>Creative Financing</h3>
+            <p>Flexible funding strategies for homeowners and investors.</p>
+          </div>
+          <div><button class="btn" onclick="location.href='#contact'">More Info</button></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Problem Solving Consultation</h3>
+            <p>Tailored advice to help you navigate complex real estate challenges.</p>
+          </div>
+          <div><button class="btn" onclick="location.href='#contact'">Book Now</button></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Real Estate Agent Services</h3>
+            <p>Experienced agents to guide you and protect your interests.</p>
+          </div>
+          <div><button class="btn" onclick="location.href='#contact'">Book Now</button></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Hard Money Lending</h3>
+            <p>Short-term lending for investment opportunities and renovations.</p>
+          </div>
+          <div><button class="btn" onclick="location.href='#contact'">Learn More</button></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Referral Partners</h3>
+            <p>Join a trusted network of professionals to grow your business.</p>
+          </div>
+          <div><button class="btn" onclick="location.href='#contact'">Join Us</button></div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="container" id="about">
+      <div class="split">
+        <img src="IMG_2206.jpeg" alt="Team photo / logo variant" />
+        <div>
+          <h2>About Atlas Innovative Partners</h2>
+          <p class="meta">Real estate experts • Family-owned • Client-focused</p>
+          <p>
+            Atlas Innovative Partners is a trusted family-owned real estate business that offers a wide range of services tailored to meet the diverse needs of homeowners, prospective homeowners, and real estate investors. We provide creative financing, expert consultations, and traditional real estate services to help clients overcome challenges and reach their goals.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="testimonials">
+      <h2>Testimonials</h2>
+      <blockquote>
+        <p><strong>Blake R.</strong> — "Atlas Innovative Partners provided expert advice and tailored solutions that helped me secure my dream home. I highly recommend their services."</p>
+      </blockquote>
+      <div style="height:12px"></div>
+      <blockquote>
+        <p><strong>Deborah S.</strong> — "Professional, dedicated, and knowledgeable. They made the home buying process smooth and stress-free."</p>
+      </blockquote>
+    </section>
+
+    <section class="container" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Phone:</strong> (253) 301-9814</p>
+          <p><strong>Email:</strong> <a href="mailto:EkmanTeam@gmail.com">EkmanTeam@gmail.com</a></p>
+          <p><strong>Mailing:</strong> P.O. Box 374, Graham, WA 98387</p>
+        </div>
+
+        <form action="mailto:EkmanTeam@gmail.com" method="POST" enctype="text/plain" style="background:#fff;padding:18px;border-radius:10px">
+          <label for="name">Name</label><br>
+          <input id="name" name="Name" type="text" style="width:100%;padding:8px;margin:8px 0;border:1px solid #ddd;border-radius:6px" required>
+          <label for="email">Email</label><br>
+          <input id="email" name="Email" type="email" style="width:100%;padding:8px;margin:8px 0;border:1px solid #ddd;border-radius:6px" required>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="Message" rows="4" style="width:100%;padding:8px;margin:8px 0;border:1px solid #ddd;border-radius:6px" required></textarea>
+          <div style="display:flex;gap:10px;align-items:center">
+            <button class="btn" type="submit">Send</button>
+            <small class="meta">(This uses your email client. For production use, connect a form service.)</small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;flex-direction:column;gap:8px;align-items:center">
+      <div>© <span id="year"></span> Atlas Innovative Partners</div>
+      <div>📧 <a href="mailto:EkmanTeam@gmail.com">EkmanTeam@gmail.com</a> | ☎ (253) 301-9814</div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle (very small, robust script)
+    (function(){
+      const btn = document.getElementById('hamburger');
+      const drawer = document.getElementById('mobileNav');
+      btn.addEventListener('click', function(){
+        const open = drawer.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+
+      // set year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Basic safety: verify logo loads, otherwise hide image to avoid broken-icon
+      const logo = document.getElementById('siteLogo');
+      logo.addEventListener('error', function(){ logo.style.display='none'; });
+    })();
+  </script>
+</body>
+</html>
